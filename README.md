@@ -2,6 +2,11 @@
 
 Full-stack MT2 practical project using React (Vite), Node.js, Express, MongoDB and Mongoose.
 
+## Live Deployment
+- **Frontend:** https://campus-event-frontend-w069.onrender.com/
+- **Backend API:** https://campus-event-backend1.onrender.com/
+- **Health Check:** https://campus-event-backend1.onrender.com/api/health
+
 ## Features
 - Dashboard counts events and registrations.
 - Create, list, search by title, and delete campus events (Workshop, Seminar, Hackathon, Competition).
